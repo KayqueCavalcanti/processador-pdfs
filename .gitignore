@@ -1,0 +1,29 @@
+# Ambiente
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Dados gerados em runtime
+processador.db
+uploads/
+!uploads/.gitkeep
+
+# Testes
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Ferramentas locais
+.claude/
+*.pdf
